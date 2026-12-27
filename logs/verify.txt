@@ -1,0 +1,5 @@
+witnesses verified cubic-free; exact ex(n): {4: 5, 5: 8, 6: 10, 7: 13, 8: 16}
+negative control rejected: K4 witness at n=4
+negative control rejected: inflated exact value at n=8
+negative control rejected: upper bound below witness at n=9
+PASS

@@ -1,0 +1,8 @@
+n=4 lower=5 upper=5 exact t=0s
+n=5 lower=8 upper=8 exact t=0s
+n=6 lower=10 upper=10 exact t=0s
+n=7 lower=13 upper=13 exact t=2s
+n=8 lower=16 upper=16 exact t=39s
+n=9 lower=18 upper=20 bracket t=42s
+exact: {4: 5, 5: 8, 6: 10, 7: 13, 8: 16}
+brackets: [(9, 18, 20)]

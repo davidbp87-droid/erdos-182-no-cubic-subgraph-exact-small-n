@@ -1,0 +1,8 @@
+backtracking checker agrees witnesses are cubic-free
+n=4: brute force over 1 graphs with >5 edges: all contain a cubic subgraph, ex(4)<=5
+n=5: brute force over 11 graphs with >8 edges: all contain a cubic subgraph, ex(5)<=8
+n=6: brute force over 1941 graphs with >10 edges: all contain a cubic subgraph, ex(6)<=10
+n=7: brute force over 198440 graphs with >13 edges: all contain a cubic subgraph, ex(7)<=13
+n=8: caps-only MILP upper bound 17 (solver encoding gives 16)
+n=9: caps-only MILP upper bound 20
+PASS
