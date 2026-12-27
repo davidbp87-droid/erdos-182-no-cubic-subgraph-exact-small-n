@@ -3,7 +3,7 @@
 **Claim.** Let ex(n) be the maximum number of edges in an n-vertex graph
 with no 3-regular subgraph (not necessarily induced). Then
 ex(4) = 5, ex(5) = 8, ex(6) = 10, ex(7) = 13, ex(8) = 16, and
-18 ≤ ex(9) ≤ 20. Witness graphs are in `data.json`.
+18 ≤ ex(9) ≤ 20 by our computation; the EPAD reviewer (6v78q2, 2026-12-27) states ex(9) = 18 via nauty geng, cited in README but not claimed as verified here (our independent MILP/CEGAR attempts did not finish). Witness graphs are in `data.json`.
 Finite partial result only; the asymptotic problem is already resolved
 in substance (Pyber; Pyber–Rödl–Szemerédi; Janzer–Sudakov;
 Chakraborti–Janzer–Methuku–Montgomery) and no prize is claimed.

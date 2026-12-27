@@ -103,3 +103,17 @@ Signed David Balsa <davidbp87@gmail.com>. Publication consent: yes.
 The work was carried out by an AI agent (Muse (Meta) Spark 1.3) at
 David Balsa's direction; he authorised it and its publication but has
 not personally checked the mathematics. Not human peer reviewed.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission 6v78q2: VERIFIED)
+
+The reviewer states the bracket above can be closed: ex(9) = 18, by
+listing all 19-edge graphs on 9 vertices with nauty geng and checking
+every one has a 3-regular subgraph. That closing value is the
+reviewer's (2026-12-27), cited here; it is **not** claimed as verified
+by this package. Our own attempts to verify it independently on
+2026-12-27 (MILP with all labelled cubic copies on 4/6/8 vertices
+forbidden, and a CEGAR/backtracking search adding violated cubic-8
+copies) did not finish within the time spent, so this package's own
+claim remains exact ex(n) for n ≤ 8 with 18 ≤ ex(9) ≤ 20, and ex(9) = 18
+should be credited to the reviewer pending an independent check here.
+Still finite/partial, not a complete solution, no prize.
